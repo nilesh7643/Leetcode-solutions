@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/nilesh7643/Leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/nilesh7643/Leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2810-faulty-keyboard](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2810-faulty-keyboard) |
+| [3894-traffic-signal-color](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2544-alternating-digit-sum](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2544-alternating-digit-sum) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3875-construct-uniform-parity-array-i](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Dynamic Programming
 |  |
@@ -225,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2810-faulty-keyboard](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
