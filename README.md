@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/nilesh7643/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1089-duplicate-zeros](https://github.com/nilesh7643/Leetcode-solutions/tree/master/1089-duplicate-zeros) |
 | [2396-strictly-palindromic-number](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2396-strictly-palindromic-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2810-faulty-keyboard](https://github.com/nilesh7643/Leetcode-solutions/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3110-score-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/nilesh7643/Leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
